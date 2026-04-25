@@ -1,0 +1,49 @@
+{
+  "name": "@nds-stack/ibank-bca-sdk",
+  "version": "1.0.0",
+  "description": "Unofficial iBank BCA SDK - Cek saldo & mutasi rekening BCA via HTTP",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./parsers": "./src/core/parsers.js",
+    "./crypto": "./src/core/crypto.js",
+    "./http": "./src/core/http.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "bca",
+    "ibank",
+    "klikbca",
+    "mutasi",
+    "saldo",
+    "bank",
+    "indonesia",
+    "bca-sdk",
+    "internet-banking",
+    "script-cek-mutasi"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "bun": ">=1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nds-stack/ibank-bca-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nds-stack/ibank-bca-sdk/issues"
+  },
+  "homepage": "https://github.com/nds-stack/ibank-bca-sdk#readme",
+  "author": "NDS Stack <nds.stack@gmail.com>",
+  "publishConfig": {
+    "access": "public"
+  }
+}
